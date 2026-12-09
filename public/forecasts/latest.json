@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T07:51:02+00:00",
-  "dataThrough": "2026-12-07",
+  "generatedAt": "2026-12-09T07:02:27+00:00",
+  "dataThrough": "2026-12-08",
   "sample": false,
   "model": {
     "name": "LightGBM quantile regression (pooled across stocks)",
@@ -26,391 +26,391 @@
   },
   "backtest": {
     "start": "2019-03-18",
-    "end": "2026-11-30",
+    "end": "2026-12-01",
     "folds": 31,
     "horizons": {
       "1": {
         "model": {
-          "directionAcc": 0.5224701689136836,
-          "mae": 0.014127081320214351
+          "directionAcc": 0.5223294955857297,
+          "mae": 0.014125028800979088
         },
         "baselines": {
           "noChange": {
-            "mae": 0.014092783450130604
+            "mae": 0.014090257314388007
           },
           "alwaysUp": {
-            "directionAcc": 0.5264993026499303,
-            "mae": 0.014072183930840898
+            "directionAcc": 0.5265888791367649,
+            "mae": 0.014069519404964252
           }
         },
-        "intervalCoverage": 0.7591996497824016,
+        "intervalCoverage": 0.7592721282783826,
         "edgeVsAlwaysUpCI95": [
-          -0.014674440931554837,
-          0.008878980730975802
+          -0.014576254480743879,
+          0.008674574552662906
         ],
-        "n": 38833
+        "n": 38853
       },
       "5": {
         "model": {
-          "directionAcc": 0.5378474733905136,
-          "mae": 0.03257526585165946
+          "directionAcc": 0.5377762858913447,
+          "mae": 0.03257927491921886
         },
         "baselines": {
           "noChange": {
-            "mae": 0.0323635349099083
+            "mae": 0.03236635032684941
           },
           "alwaysUp": {
-            "directionAcc": 0.5533739795391134,
-            "mae": 0.03215537803671169
+            "directionAcc": 0.5533205949184052,
+            "mae": 0.03215851800293933
           }
         },
-        "intervalCoverage": 0.7478388769901685,
+        "intervalCoverage": 0.7478142006035128,
         "edgeVsAlwaysUpCI95": [
-          -0.026758100344214067,
-          -0.0029319226019628463
+          -0.026605023266757743,
+          -0.0029406131458778427
         ],
-        "n": 38753
+        "n": 38773
       }
     }
   },
   "forecasts": [
     {
       "symbol": "AAPL",
-      "asOf": "2026-12-07",
-      "lastClose": 349.46,
+      "asOf": "2026-12-08",
+      "lastClose": 354.05,
       "horizons": {
         "1": {
-          "predReturn": 0.000203,
-          "low": -0.01729,
-          "high": 0.013885
+          "predReturn": 0.002141,
+          "low": -0.015554,
+          "high": 0.01496
         },
         "5": {
-          "predReturn": 0.012685,
-          "low": -0.033327,
-          "high": 0.03481
+          "predReturn": 0.009157,
+          "low": -0.039361,
+          "high": 0.034113
         }
       }
     },
     {
       "symbol": "MSFT",
-      "asOf": "2026-12-07",
-      "lastClose": 458.57,
+      "asOf": "2026-12-08",
+      "lastClose": 476.88,
       "horizons": {
         "1": {
-          "predReturn": 0.001331,
-          "low": -0.022506,
-          "high": 0.025359
+          "predReturn": 0.002083,
+          "low": -0.02179,
+          "high": 0.030699
         },
         "5": {
-          "predReturn": 0.019304,
-          "low": -0.045355,
-          "high": 0.058898
+          "predReturn": 0.015732,
+          "low": -0.06246,
+          "high": 0.057544
         }
       }
     },
     {
       "symbol": "NVDA",
-      "asOf": "2026-12-07",
-      "lastClose": 130.87,
+      "asOf": "2026-12-08",
+      "lastClose": 129.86,
       "horizons": {
         "1": {
-          "predReturn": 0.005614,
-          "low": -0.041925,
-          "high": 0.050295
+          "predReturn": 0.004168,
+          "low": -0.04297,
+          "high": 0.050786
         },
         "5": {
-          "predReturn": 0.025583,
-          "low": -0.110258,
-          "high": 0.13779
+          "predReturn": 0.024587,
+          "low": -0.091965,
+          "high": 0.137756
         }
       }
     },
     {
       "symbol": "GOOGL",
-      "asOf": "2026-12-07",
-      "lastClose": 287.75,
+      "asOf": "2026-12-08",
+      "lastClose": 284.55,
       "horizons": {
         "1": {
-          "predReturn": 0.000295,
-          "low": -0.024007,
-          "high": 0.022813
+          "predReturn": 0.001891,
+          "low": -0.025344,
+          "high": 0.027368
         },
         "5": {
-          "predReturn": 0.012697,
-          "low": -0.060101,
-          "high": 0.064514
+          "predReturn": 0.015058,
+          "low": -0.067866,
+          "high": 0.073879
         }
       }
     },
     {
       "symbol": "META",
-      "asOf": "2026-12-07",
-      "lastClose": 650.6,
+      "asOf": "2026-12-08",
+      "lastClose": 660.62,
       "horizons": {
         "1": {
-          "predReturn": 7.6e-05,
-          "low": -0.026599,
-          "high": 0.030164
+          "predReturn": 0.002033,
+          "low": -0.022626,
+          "high": 0.026346
         },
         "5": {
-          "predReturn": 0.014631,
-          "low": -0.075305,
-          "high": 0.076695
+          "predReturn": 0.014856,
+          "low": -0.062565,
+          "high": 0.072223
         }
       }
     },
     {
       "symbol": "AMZN",
-      "asOf": "2026-12-07",
-      "lastClose": 255.26,
+      "asOf": "2026-12-08",
+      "lastClose": 259.43,
       "horizons": {
         "1": {
-          "predReturn": 0.000383,
-          "low": -0.019263,
-          "high": 0.018519
+          "predReturn": 0.002005,
+          "low": -0.022001,
+          "high": 0.020189
         },
         "5": {
-          "predReturn": 0.012406,
-          "low": -0.044614,
-          "high": 0.042281
+          "predReturn": 0.010777,
+          "low": -0.056932,
+          "high": 0.045503
         }
       }
     },
     {
       "symbol": "TSLA",
-      "asOf": "2026-12-07",
-      "lastClose": 368.12,
+      "asOf": "2026-12-08",
+      "lastClose": 364.7,
       "horizons": {
         "1": {
-          "predReturn": 0.000796,
-          "low": -0.032504,
-          "high": 0.04156
+          "predReturn": 0.002249,
+          "low": -0.037228,
+          "high": 0.0439
         },
         "5": {
-          "predReturn": 0.011993,
-          "low": -0.09916,
-          "high": 0.095952
+          "predReturn": 0.012611,
+          "low": -0.099679,
+          "high": 0.09308
         }
       }
     },
     {
       "symbol": "NFLX",
-      "asOf": "2026-12-07",
-      "lastClose": 58.98,
+      "asOf": "2026-12-08",
+      "lastClose": 59.46,
       "horizons": {
         "1": {
-          "predReturn": -0.00011,
-          "low": -0.022678,
-          "high": 0.024225
+          "predReturn": 0.001716,
+          "low": -0.022018,
+          "high": 0.027781
         },
         "5": {
-          "predReturn": 0.016561,
-          "low": -0.057247,
-          "high": 0.057788
+          "predReturn": 0.014391,
+          "low": -0.061421,
+          "high": 0.055609
         }
       }
     },
     {
       "symbol": "DIS",
-      "asOf": "2026-12-07",
-      "lastClose": 132.94,
+      "asOf": "2026-12-08",
+      "lastClose": 133.07,
       "horizons": {
         "1": {
-          "predReturn": -0.000513,
-          "low": -0.019901,
-          "high": 0.018146
+          "predReturn": 0.00208,
+          "low": -0.013301,
+          "high": 0.017385
         },
         "5": {
-          "predReturn": 0.01616,
-          "low": -0.041087,
-          "high": 0.036198
+          "predReturn": 0.012228,
+          "low": -0.037762,
+          "high": 0.029749
         }
       }
     },
     {
       "symbol": "NKE",
-      "asOf": "2026-12-07",
-      "lastClose": 34.19,
+      "asOf": "2026-12-08",
+      "lastClose": 34.38,
       "horizons": {
         "1": {
-          "predReturn": 0.000551,
-          "low": -0.030705,
-          "high": 0.02934
+          "predReturn": 0.002107,
+          "low": -0.022916,
+          "high": 0.024727
         },
         "5": {
-          "predReturn": 0.014121,
-          "low": -0.068533,
-          "high": 0.083713
+          "predReturn": 0.013646,
+          "low": -0.056224,
+          "high": 0.070785
         }
       }
     },
     {
       "symbol": "KO",
-      "asOf": "2026-12-07",
-      "lastClose": 96.34,
+      "asOf": "2026-12-08",
+      "lastClose": 97.05,
       "horizons": {
         "1": {
-          "predReturn": -0.000213,
-          "low": -0.012702,
-          "high": 0.011647
+          "predReturn": 0.00164,
+          "low": -0.013504,
+          "high": 0.014964
         },
         "5": {
-          "predReturn": 0.013567,
-          "low": -0.025646,
-          "high": 0.031038
+          "predReturn": 0.008225,
+          "low": -0.036226,
+          "high": 0.034653
         }
       }
     },
     {
       "symbol": "WMT",
-      "asOf": "2026-12-07",
-      "lastClose": 125.72,
+      "asOf": "2026-12-08",
+      "lastClose": 126.31,
       "horizons": {
         "1": {
-          "predReturn": 0.000261,
-          "low": -0.01847,
-          "high": 0.014589
+          "predReturn": 0.002149,
+          "low": -0.014551,
+          "high": 0.015846
         },
         "5": {
-          "predReturn": 0.015865,
-          "low": -0.032502,
-          "high": 0.039449
+          "predReturn": 0.009624,
+          "low": -0.034657,
+          "high": 0.037439
         }
       }
     },
     {
       "symbol": "JPM",
-      "asOf": "2026-12-07",
-      "lastClose": 314.78,
+      "asOf": "2026-12-08",
+      "lastClose": 311.53,
       "horizons": {
         "1": {
-          "predReturn": -0.000409,
-          "low": -0.017838,
-          "high": 0.015279
+          "predReturn": 0.002187,
+          "low": -0.021654,
+          "high": 0.024654
         },
         "5": {
-          "predReturn": 0.011346,
-          "low": -0.035946,
-          "high": 0.037356
+          "predReturn": 0.010084,
+          "low": -0.038266,
+          "high": 0.05017
         }
       }
     },
     {
       "symbol": "V",
-      "asOf": "2026-12-07",
-      "lastClose": 433.56,
+      "asOf": "2026-12-08",
+      "lastClose": 437.47,
       "horizons": {
         "1": {
-          "predReturn": 0.000519,
-          "low": -0.015781,
-          "high": 0.013679
+          "predReturn": 0.001542,
+          "low": -0.013416,
+          "high": 0.013616
         },
         "5": {
-          "predReturn": 0.011457,
-          "low": -0.030981,
-          "high": 0.028007
+          "predReturn": 0.008751,
+          "low": -0.036598,
+          "high": 0.027239
         }
       }
     },
     {
       "symbol": "JNJ",
-      "asOf": "2026-12-07",
-      "lastClose": 267.91,
+      "asOf": "2026-12-08",
+      "lastClose": 267.84,
       "horizons": {
         "1": {
-          "predReturn": 0.000299,
-          "low": -0.018436,
-          "high": 0.015091
+          "predReturn": 0.001957,
+          "low": -0.01719,
+          "high": 0.017545
         },
         "5": {
-          "predReturn": 0.012589,
-          "low": -0.034568,
-          "high": 0.03839
+          "predReturn": 0.010549,
+          "low": -0.0396,
+          "high": 0.040046
         }
       }
     },
     {
       "symbol": "UNH",
-      "asOf": "2026-12-07",
-      "lastClose": 358.6,
+      "asOf": "2026-12-08",
+      "lastClose": 361.58,
       "horizons": {
         "1": {
-          "predReturn": 0.000485,
-          "low": -0.028022,
-          "high": 0.025435
+          "predReturn": 0.001369,
+          "low": -0.028099,
+          "high": 0.0303
         },
         "5": {
-          "predReturn": 0.013644,
-          "low": -0.055747,
-          "high": 0.062036
+          "predReturn": 0.009564,
+          "low": -0.072561,
+          "high": 0.068654
         }
       }
     },
     {
       "symbol": "XOM",
-      "asOf": "2026-12-07",
-      "lastClose": 162.15,
+      "asOf": "2026-12-08",
+      "lastClose": 162.74,
       "horizons": {
         "1": {
-          "predReturn": -0.000122,
-          "low": -0.017314,
-          "high": 0.014317
+          "predReturn": 0.001818,
+          "low": -0.011761,
+          "high": 0.014174
         },
         "5": {
-          "predReturn": 0.00998,
-          "low": -0.038274,
-          "high": 0.038724
+          "predReturn": 0.007111,
+          "low": -0.037203,
+          "high": 0.03244
         }
       }
     },
     {
       "symbol": "CAT",
-      "asOf": "2026-12-07",
-      "lastClose": 563.69,
+      "asOf": "2026-12-08",
+      "lastClose": 563.4,
       "horizons": {
         "1": {
-          "predReturn": -0.000217,
-          "low": -0.029011,
-          "high": 0.032409
+          "predReturn": 0.001648,
+          "low": -0.028456,
+          "high": 0.031566
         },
         "5": {
-          "predReturn": 0.017859,
-          "low": -0.088092,
-          "high": 0.082732
+          "predReturn": 0.016056,
+          "low": -0.075513,
+          "high": 0.08956
         }
       }
     },
     {
       "symbol": "SPY",
-      "asOf": "2026-12-07",
-      "lastClose": 721.14,
+      "asOf": "2026-12-08",
+      "lastClose": 724.36,
       "horizons": {
         "1": {
-          "predReturn": 0.000256,
-          "low": -0.016365,
-          "high": 0.015069
+          "predReturn": 0.001701,
+          "low": -0.011153,
+          "high": 0.015331
         },
         "5": {
-          "predReturn": 0.010091,
-          "low": -0.032958,
-          "high": 0.034555
+          "predReturn": 0.008097,
+          "low": -0.033087,
+          "high": 0.034261
         }
       }
     },
     {
       "symbol": "QQQ",
-      "asOf": "2026-12-07",
-      "lastClose": 644.16,
+      "asOf": "2026-12-08",
+      "lastClose": 649.73,
       "horizons": {
         "1": {
-          "predReturn": -0.000455,
-          "low": -0.021364,
-          "high": 0.018485
+          "predReturn": 0.001624,
+          "low": -0.018184,
+          "high": 0.018982
         },
         "5": {
-          "predReturn": 0.013059,
-          "low": -0.043353,
-          "high": 0.053484
+          "predReturn": 0.013117,
+          "low": -0.047636,
+          "high": 0.045087
         }
       }
     }
