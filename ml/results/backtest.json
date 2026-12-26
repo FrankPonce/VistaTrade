@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:44:49+00:00",
+  "generatedAt": "2026-12-26T02:33:36+00:00",
   "dataThrough": "2026-12-24",
   "model": {
     "name": "LightGBM quantile regression (pooled across stocks)",
