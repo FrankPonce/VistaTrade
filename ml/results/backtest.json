@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:04:29+00:00",
+  "generatedAt": "2027-01-02T02:52:32+00:00",
   "dataThrough": "2026-12-31",
   "model": {
     "name": "LightGBM quantile regression (pooled across stocks)",
@@ -35,7 +35,7 @@
         },
         "baselines": {
           "noChange": {
-            "mae": 0.014082820576461732
+            "mae": 0.014082820576461735
           },
           "alwaysUp": {
             "directionAcc": 0.5262699713232282,

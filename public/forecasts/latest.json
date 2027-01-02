@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:04:29+00:00",
+  "generatedAt": "2027-01-02T02:52:32+00:00",
   "dataThrough": "2026-12-31",
   "sample": false,
   "model": {
@@ -36,7 +36,7 @@
         },
         "baselines": {
           "noChange": {
-            "mae": 0.014082820576461732
+            "mae": 0.014082820576461735
           },
           "alwaysUp": {
             "directionAcc": 0.5262699713232282,
@@ -370,7 +370,7 @@
       "horizons": {
         "1": {
           "predReturn": -0.000415,
-          "low": -0.026089,
+          "low": -0.02598,
           "high": 0.022469
         },
         "5": {
